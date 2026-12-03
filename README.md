@@ -354,4 +354,4 @@ I'm building **kkso882 Obfuscator** mostly on my own, and the codebase has grown
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=140&section=footer" width="100%" alt="footer"/>
 
 </div>
-# add:bot [https://discord.com/oauth2/authorize?client_id=1557760879121137685&scope=bot%20applications.commands&permissions=0] (https://discord.com/oauth2/authorize?client_id=1557760879121137685&scope=bot%20applications.commands&permissions=0)
+# add:bot `` https://discord.com/oauth2/authorize?client_id=1557760879121137685&scope=bot%20applications.commands&permissions=0 ``
